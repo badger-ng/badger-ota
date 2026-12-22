@@ -1,4 +1,14 @@
 {
-  "android": {},
+  "android": {
+    "35": {
+      "version": 1,
+      "url": "https://github.com/badger-ng/badger-ota/releases/download/android-35-v1/android-35-v1.zip",
+      "note": "city of residence and network speed auto run update",
+      "releasedAt": "2026-12-22T23:06:35Z",
+      "revertToStore": false,
+      "sha256": "4163c1e1e9f99ad1b164cb8b5ba33b6b75f604c74e07bacb77c7480386c86fa6",
+      "signature": "2vfdrMciWgRvvZd79XopsRMjN/qDXRjQuIq+hPdhWXjQvJDgWUY6Dmogz/8V7l3v0Ft3RHRSYVe7WboI4jL9BA=="
+    }
+  },
   "ios": {}
 }
