@@ -1,14 +1,4 @@
 {
-  "android": {
-    "36": {
-      "version": 1,
-      "url": "https://github.com/badger-ng/badger-ota/releases/download/android-36-v1/android-36-v1.zip",
-      "note": "",
-      "releasedAt": "2026-12-22T22:46:58Z",
-      "revertToStore": false,
-      "sha256": "8a4d1831736b361cf98bea67cf0f0932e1247b4bba2d6e0073be084321f7317b",
-      "signature": "pSWAAzgpXpEZgZTqqo8ClKJmS3qGXhWbdVham5k6UjcYoivfOYglgiFb5YljaaEvUWAnyy28Ac9o8CXn6FqBAg=="
-    }
-  },
+  "android": {},
   "ios": {}
 }
